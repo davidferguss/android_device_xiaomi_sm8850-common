@@ -6,9 +6,15 @@
 package com.xiaomi.settings
 
 import android.content.BroadcastReceiver
+import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
+import android.os.UserHandle
 import android.util.Log
+import com.xiaomi.settings.haptics.HapticsService
+import com.xiaomi.settings.haptics.HapticsSettingsActivity
+import com.xiaomi.settings.haptics.VibratorTunerWrapper
 import com.xiaomi.settings.thermal.ThermalService
 import com.xiaomi.settings.touch.TouchReportRateService
 
@@ -23,6 +29,18 @@ class BootCompletedReceiver : BroadcastReceiver() {
     }
 
     private fun onBootCompleted(context: Context) {
+        val hapticsSupported = VibratorTunerWrapper.isSupported(context)
+        runCatching {
+            context.packageManager.setComponentEnabledSetting(
+                ComponentName(context, HapticsSettingsActivity::class.java),
+                if (hapticsSupported) PackageManager.COMPONENT_ENABLED_STATE_ENABLED
+                else PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
+                PackageManager.DONT_KILL_APP,
+            )
+        }.onFailure { e -> Log.w(TAG, "Failed to update HapticsSettingsActivity state", e) }
+        if (hapticsSupported) {
+            context.startServiceAsUser(Intent(context, HapticsService::class.java), UserHandle.CURRENT)
+        }
     }
 
     private fun onLockedBootCompleted(context: Context) {
