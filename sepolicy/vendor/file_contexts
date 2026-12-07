@@ -207,3 +207,6 @@
 # MiFace
 /(odm|vendor/odm)/bin/hw/mifaced u:object_r:hal_miface_default_exec:s0
 /data/vendor/face(/.*)?         u:object_r:face_vendor_data_file:s0
+
+# Dolby Vision
+/odm/bin/hw/dvs-aidl-service                                     u:object_r:dvs_aidl_default_exec:s0
