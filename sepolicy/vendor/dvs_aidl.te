@@ -19,3 +19,6 @@ allow dvs_aidl_default vendor_sysfs_graphics:dir { open read search };
 allow dvs_aidl_default vendor_sysfs_graphics:file { getattr open read };
 allow dvs_aidl_server dvs_aidl_client:binder { call transfer };
 allow dvs_aidl_server dvs_aidl_client:fd *;
+# Vendor users of the Dolby Vision service
+typeattribute hal_graphics_composer_default dvs_aidl_client;
+typeattribute mediacodec dvs_aidl_client;
