@@ -13,5 +13,20 @@
     "repository": "xt0032rus/vendor_lunaris_dolby",
     "target_path": "vendor/lunaris/dolby",
     "branch": "lineage-24.0"
+  },
+  {
+    "repository": "xt0032rus/android_kernel_xiaomi_sm8850",
+    "target_path": "kernel/platform/kernel-6.12/vendor/xiaomi/sm8850",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "xt0032rus/android_kernel_xiaomi_sm8850-devicetrees",
+    "target_path": "kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-devicetrees",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "xt0032rus/android_kernel_xiaomi_sm8850-modules",
+    "target_path": "kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-modules",
+    "branch": "lineage-24.0"
   }
 ]
