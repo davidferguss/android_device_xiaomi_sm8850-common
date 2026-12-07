@@ -15,18 +15,18 @@
     "branch": "lineage-24.0"
   },
   {
-    "repository": "xt0032rus/android_kernel_xiaomi_sm8850",
+    "repository": "davidferguss/android_kernel_xiaomi_sm8850",
     "target_path": "kernel/platform/kernel-6.12/vendor/xiaomi/sm8850",
-    "branch": "lineage-24.0"
+    "branch": "pixel17"
   },
   {
-    "repository": "xt0032rus/android_kernel_xiaomi_sm8850-devicetrees",
+    "repository": "davidferguss/android_kernel_xiaomi_sm8850-devicetrees",
     "target_path": "kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-devicetrees",
-    "branch": "lineage-24.0"
+    "branch": "pixel17"
   },
   {
-    "repository": "xt0032rus/android_kernel_xiaomi_sm8850-modules",
+    "repository": "davidferguss/android_kernel_xiaomi_sm8850-modules",
     "target_path": "kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-modules",
-    "branch": "lineage-24.0"
+    "branch": "pixel17"
   }
 ]
