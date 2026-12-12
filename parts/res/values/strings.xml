@@ -12,6 +12,25 @@
     <string name="touch_high_sampling_rate_title">High Touch Sampling Rate</string>
     <string name="touch_high_sampling_rate_footer">Increase touchscreen polling rate</string>
 
+    <!-- Thermal profiles -->
+    <string name="thermal_title">Thermal profiles</string>
+    <string name="thermal_summary">Per-app performance and temperature limits</string>
+    <string name="thermal_per_app_title">Use per-app thermal profiles</string>
+    <string name="thermal_default_title">Default profile</string>
+    <string name="thermal_apps_title">Apps</string>
+    <string name="thermal_footer">The thermal profile decides how hot the phone may get before the CPU, GPU and charging speed are throttled. Game and performance profiles allow more heat and use more battery. Screen off always uses the default profile.</string>
+    <string name="thermal_profile_auto">Automatic (%1$s)</string>
+    <string name="thermal_profile_default">default</string>
+    <string name="thermal_profile_normal">Balanced</string>
+    <string name="thermal_profile_game">Gaming</string>
+    <string name="thermal_profile_game_heavy">Gaming (heavy)</string>
+    <string name="thermal_profile_performance">Performance (no limits)</string>
+    <string name="thermal_profile_camera">Camera</string>
+    <string name="thermal_profile_video">Video</string>
+    <string name="thermal_profile_videochat">Video call</string>
+    <string name="thermal_profile_navigation">Navigation</string>
+    <string name="thermal_profile_phone">Phone</string>
+
     <!-- MiSound settings (sub-page) -->
 
     <!-- Earpiece EQ (DynamicsProcessing pre-EQ on the speaker channels) -->

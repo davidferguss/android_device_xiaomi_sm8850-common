@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Thermal profiles -->
+    <string name="thermal_title">Perfiles térmicos</string>
+    <string name="thermal_summary">Límites de rendimiento y temperatura por app</string>
+    <string name="thermal_per_app_title">Usar perfiles térmicos por app</string>
+    <string name="thermal_default_title">Perfil predeterminado</string>
+    <string name="thermal_apps_title">Apps</string>
+    <string name="thermal_footer">El perfil térmico decide cuánto puede calentarse el teléfono antes de limitar la CPU, la GPU y la velocidad de carga. Los perfiles de juego y rendimiento permiten más temperatura y gastan más batería. Con la pantalla apagada siempre se usa el perfil predeterminado.</string>
+    <string name="thermal_profile_auto">Automático (%1$s)</string>
+    <string name="thermal_profile_default">predeterminado</string>
+    <string name="thermal_profile_normal">Equilibrado</string>
+    <string name="thermal_profile_game">Juegos</string>
+    <string name="thermal_profile_game_heavy">Juegos (exigente)</string>
+    <string name="thermal_profile_performance">Rendimiento (sin límites)</string>
+    <string name="thermal_profile_camera">Cámara</string>
+    <string name="thermal_profile_video">Vídeo</string>
+    <string name="thermal_profile_videochat">Videollamada</string>
+    <string name="thermal_profile_navigation">Navegación</string>
+    <string name="thermal_profile_phone">Teléfono</string>
+</resources>
