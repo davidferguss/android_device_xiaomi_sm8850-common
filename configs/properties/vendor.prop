@@ -216,13 +216,13 @@ vendor.gatekeeper.is_security_level_spu=0
 vendor.keymint.retry_timer=5
 
 # Logging
-log.tag.AGM=W
+log.tag.CCodecBuffers=I
+log.tag.CCodecConfig=I
 log.tag.AHAL_ModulePrimary_MI=W
 log.tag.AHAL_StreamOut_QTI=W
 log.tag.AgmIpc::Server=W
 log.tag.DlbQdspGefDriver=W
 log.tag.DrmLibRpmb=W
-log.tag.PAL=W
 log.tag.SDM=E
 log.tag.SV=W
 log.tag.gsl=W
@@ -305,3 +305,6 @@ ro.config.vc_call_vol_steps=11
 
 # WLAN
 wifi.aware.interface=wifi-aware0
+
+# Audio HAL log level: 1 = errors and info, 2 (default) adds debug
+persist.vendor.audio.debugLevel=1
