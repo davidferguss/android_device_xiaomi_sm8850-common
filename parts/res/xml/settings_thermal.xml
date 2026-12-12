@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/thermal_title">
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="thermal_per_app_enabled"
+        android:title="@string/thermal_per_app_title"
+        android:defaultValue="true" />
+
+    <ListPreference
+        android:key="thermal_default_profile"
+        android:title="@string/thermal_default_title"
+        android:dialogTitle="@string/thermal_default_title"
+        android:defaultValue="0" />
+
+    <PreferenceCategory
+        android:key="thermal_apps"
+        android:title="@string/thermal_apps_title" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:title="@string/thermal_footer"
+        android:selectable="false" />
+
+</PreferenceScreen>

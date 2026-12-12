@@ -9,6 +9,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.util.Log
+import com.xiaomi.settings.thermal.ThermalService
 import com.xiaomi.settings.touch.TouchReportRateService
 
 class BootCompletedReceiver : BroadcastReceiver() {
@@ -27,6 +28,9 @@ class BootCompletedReceiver : BroadcastReceiver() {
     private fun onLockedBootCompleted(context: Context) {
         // Touch
         TouchReportRateService.startService(context)
+
+        // Thermal profiles
+        ThermalService.startService(context)
     }
 
     companion object {

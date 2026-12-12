@@ -44,9 +44,9 @@ on post-fs-data
     chmod 0660 /sys/class/xm_power/charger/wls_rev_charge/reverse_chg_mode
     chmod 0660 /sys/class/xm_power/charger/smart_charge/smart_night
 
-on property:sys.boot_completed=1
-    # Set thermal mode to mgame
-    write /sys/devices/virtual/thermal/thermal_message/sconfig 19
+on boot
+    # Start balanced; XiaomiParts switches the thermal profile per app
+    write /sys/devices/virtual/thermal/thermal_message/sconfig 0
 
 on shutdown
     write /sys/class/xm_power/charger/charger_partition/charger_partition_poweroffmode 1
