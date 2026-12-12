@@ -105,6 +105,7 @@ BOARD_USES_GENERIC_KERNEL_IMAGE := true
 ifeq ($(TARGET_OPT_IN_OSS_KERNEL),true)
 TARGET_KERNEL_PLATFORM_TARGET := $(PRODUCT_DEVICE)_perf
 TARGET_KERNEL_SOURCE := vendor/xiaomi/sm8850
+TARGET_KERNEL_BAZEL_FLAGS := --defconfig_fragment=//$(TARGET_KERNEL_SOURCE):arch/arm64/configs/skyline.fragment
 TARGET_KERNEL_UNSAFE_DDK_HEADERS := true
 TARGET_KERNEL_VERSION := 6.12
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(COMMON_PATH)/configs/modules/modules.load))
