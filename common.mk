@@ -226,9 +226,12 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.device_id_attestation.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.device_id_attestation.xml
 
 # Lineage Health
-$(call soong_config_set,lineage_health,charging_control_charging_disabled,1)
-$(call soong_config_set,lineage_health,charging_control_charging_enabled,0)
-$(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class/xm_power/charger/smart_charge/smart_night)
+# smart_night only stops charging from 80% up, so limits below that were ignored.
+# Use the endurance (bit 4) request of smart_chg with a 1% limit (bits 16-23)
+# instead: bit 0 set stops charging at any level, bit 0 clear resumes it.
+$(call soong_config_set,lineage_health,charging_control_charging_disabled,65553)
+$(call soong_config_set,lineage_health,charging_control_charging_enabled,65552)
+$(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class/xm_power/charger/smart_charge/smart_chg)
 $(call soong_config_set_bool,lineage_health,charging_control_supports_bypass,false)
 
 PRODUCT_PACKAGES += \
