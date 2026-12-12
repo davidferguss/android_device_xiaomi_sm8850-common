@@ -215,6 +215,26 @@ vendor.gatekeeper.disable_spu=true
 vendor.gatekeeper.is_security_level_spu=0
 vendor.keymint.retry_timer=5
 
+# Logging
+log.tag.AGM=W
+log.tag.AHAL_ModulePrimary_MI=W
+log.tag.AHAL_StreamOut_QTI=W
+log.tag.AgmIpc::Server=W
+log.tag.DlbQdspGefDriver=W
+log.tag.DrmLibRpmb=W
+log.tag.PAL=W
+log.tag.SDM=E
+log.tag.SV=W
+log.tag.gsl=W
+log.tag.kv_xml_parser=W
+log.tag.libsensor-boledalgo=W
+log.tag.libsensor-parseRGB=W
+log.tag.libsensor-qshcalapi=W
+log.tag.qcrilNrd=I
+log.tag.sensors-hal=W
+log.tag.vendor.qti.hardware.display.composer-service=W
+log.tag.vendor.qti.vibratorOL=I
+
 # Media
 debug.c2.use_dmabufheaps=1
 debug.stagefright.c2inputsurface=-1
