@@ -408,4 +408,8 @@
 
     <!-- Specifies the maximum burn-in offset vertically. -->
     <integer name="config_burnInProtectionMaxVerticalOffset">40</integer>
+
+    <!-- smart_chg does not read back the value written to it, so always set the
+         charging control toggle instead of comparing it first. -->
+    <bool name="config_chargingControlToggleSetAlways">true</bool>
 </resources>
