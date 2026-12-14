@@ -4,3 +4,6 @@ allow mediacodec vendor_synx_device:chr_file rw_file_perms;
 
 # The vendor codec performance library reads the SoC name from this process.
 get_prop(mediacodec, vendor_soc_name_prop)
+
+# The Dolby audio decoders read their tuning from the Dolby AIDL service.
+hal_client_domain(mediacodec, hal_aidl_dms)

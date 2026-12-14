@@ -151,12 +151,18 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/bin/hw/vendor.qti.media.c2audio@1.0-service',
     ): blob_fixup()
         .replace_needed('android.hardware.media.c2-V1-ndk.so', 'android.hardware.media.c2-V2-ndk.so'),
+    'vendor/bin/hw/vendor.hardware.media.c2.custom': blob_fixup()
+        .replace_needed('android.hardware.media.c2-V1-ndk.so', 'android.hardware.media.c2-V2-ndk.so')
+        .replace_needed('libcodec2_aidl.so', 'libcodec2_aidl_noisurface.so'),
     (
         'vendor/lib64/libaudioserviceexampleimpl.so',
     ): blob_fixup()
         .add_needed('libaudioutils_shim.so')
         .add_needed('libbluetooth_audio_session_aidl_shim.so'),
-    'vendor/etc/vintf/manifest/c2_manifest_vendor.xml': blob_fixup()
+    (
+        'vendor/etc/vintf/manifest/c2_manifest_vendor.xml',
+        'vendor/etc/vintf/manifest/media_c2_mi.xml',
+    ): blob_fixup()
         .regex_replace(r'(\s*)(<name>android\.hardware\.media\.c2</name>)(?:\s*<version>\d+</version>)?', r'\1\2\1<version>2</version>'),
     'system_ext/lib64/libwfdmmsrc_system.so': blob_fixup()
         .replace_needed('libaudioclient.so', 'libaudiobase.so'),
