@@ -308,3 +308,5 @@ wifi.aware.interface=wifi-aware0
 
 # Audio HAL log level: 1 = errors and info, 2 (default) adds debug
 persist.vendor.audio.debugLevel=1
+log.tag.AudioSystem-JNI=E
+log.tag.libbinder.BackendUnifiedServiceManager=E
