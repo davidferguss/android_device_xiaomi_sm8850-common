@@ -13,3 +13,6 @@ type mitee_client_device, dev_type;
 
 # Touchfeature
 type touchfeature_device, dev_type;
+
+# Camera DMA mapper used by the DSAC library of the camera HAL
+type vendor_dio_dma_mapper_device, dev_type;

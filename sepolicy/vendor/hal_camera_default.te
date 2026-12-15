@@ -70,3 +70,10 @@ dontaudit hal_camera_default fs_bpf_vendor:dir search;
 
 # The camera performance client reads cpu.shares and cpuset placement.
 allow hal_camera_default cgroup:file read;
+
+# DSAC threads of the camera HAL map buffers through /dev/dio_dma_mapper_misc.
+allow hal_camera_default vendor_dio_dma_mapper_device:chr_file rw_file_perms;
+# The camera HAL reads the zygote configuration properties.
+get_prop(hal_camera_default, zygote_config_prop)
+# Reading the kernel log is only diagnostics; keep it blocked and quiet.
+dontaudit hal_camera_default kmsg_device:chr_file read;

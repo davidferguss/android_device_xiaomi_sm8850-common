@@ -30,6 +30,7 @@
 /data/vendor/aon(/.*)? u:object_r:vendor_aon_vendor_data_file:s0
 /dev/camlog u:object_r:camlog_device:s0
 /dev/miev u:object_r:vendor_miev_device:s0
+/dev/dio_dma_mapper_misc                                  u:object_r:vendor_dio_dma_mapper_device:s0
 /mnt/vendor/persist/camera(/.*)? u:object_r:camera_persist_file:s0
 /mnt/vendor/persist/wlan u:object_r:vendor_myron_wlan_persist_file:s0
 /mnt/vendor/persist/wlan/wlan_mac\.bin u:object_r:vendor_myron_wlan_persist_file:s0
