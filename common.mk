@@ -328,6 +328,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/etc/fstab.qcom:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.qcom
 
+# Audio effects: hand out cleared AIDL effect buffers, or the idle QTI volume
+# listener on fast-track sessions can mix stale heap audio into the speaker.
+$(call soong_config_set_bool,libaudiohal,zero_effect_buffers,true)
+
 # Parts
 PRODUCT_PACKAGES += \
     XiaomiParts
