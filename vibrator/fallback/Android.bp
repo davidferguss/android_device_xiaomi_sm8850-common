@@ -1,0 +1,21 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// QTI vibrator HAL without VINTF fragment (vibratorfeature-wrapper declares IVibrator/default).
+// init starts it only when the wrapper sets vendor.vibrator.qti_fallback=1, which it does
+// when the stock HyperOS HAL is not available.
+cc_binary {
+    name: "vibrator-qti-fallback",
+    relative_install_path: "hw",
+    device_specific: true,
+    init_rc: ["vibrator-qti-fallback.rc"],
+    srcs: ["service.cpp"],
+    shared_libs: [
+        "android.hardware.vibrator-V2-ndk",
+        "libbase",
+        "libbinder_ndk",
+        "vendor.qti.hardware.vibrator.impl",
+    ],
+}

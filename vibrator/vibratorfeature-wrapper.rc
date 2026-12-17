@@ -3,6 +3,5 @@ service vendor.vibratorfeature-wrapper /odm/bin/hw/vibratorfeature-wrapper
     user system
     group system
 
-# The wrapper holds a binder to the stock HAL: restart together with it
-on property:init.svc.vibratorfeature-hal-service=restarting
-    restart vendor.vibratorfeature-wrapper
+# The wrapper exits when the stock HAL dies and init restarts it, so it binds to the new
+# instance; no property trigger is needed

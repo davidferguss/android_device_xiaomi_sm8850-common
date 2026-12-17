@@ -32,3 +32,6 @@ allow system_app hal_vibrator_tuner_service:service_manager find;
 binder_call(system_app, hal_vibrator_default)
 allow platform_app hal_vibrator_tuner_service:service_manager find;
 binder_call(platform_app, hal_vibrator_default)
+
+# vibratorfeature-wrapper asks init to start vibrator-qti-fallback when the stock HAL is missing
+set_prop(hal_vibrator_default, vendor_vibrator_fallback_prop)

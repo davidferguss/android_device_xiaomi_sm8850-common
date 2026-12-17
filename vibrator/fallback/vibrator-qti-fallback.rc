@@ -1,0 +1,9 @@
+service vendor.vibrator-qti-fallback /odm/bin/hw/vibrator-qti-fallback
+    class hal
+    user system
+    group system input wakelock
+    capabilities BLOCK_SUSPEND
+    disabled
+
+on property:vendor.vibrator.qti_fallback=1
+    start vendor.vibrator-qti-fallback
