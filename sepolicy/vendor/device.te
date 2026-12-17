@@ -16,3 +16,6 @@ type touchfeature_device, dev_type;
 
 # Camera DMA mapper used by the DSAC library of the camera HAL
 type vendor_dio_dma_mapper_device, dev_type;
+
+# RichTap haptics node of the stock vibrator HAL
+type aac_richtap_dev_device, dev_type;
