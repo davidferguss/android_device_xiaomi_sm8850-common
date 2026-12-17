@@ -118,3 +118,11 @@ persist.vendor.sensor.mischeck=true
 
 # Partition
 ro.product.property_source_order=odm,vendor,product,system_ext,system
+
+# Vibrator (stock HyperOS HAL, values from the stock odm of OS4.0.6.0.XPMCNXM)
+ro.odm.mm.vibrator.sys_path=/sys/class/qcom-haptics
+ro.odm.mm.vibrator.device_type=agm
+ro.odm.mm.vibrator.resonant_frequency=170
+ro.odm.mm.vibrator.slide_effect_protect_time=35
+ro.odm.mm.vibrator.audio_haptic_support=true
+ro.odm.mm.vibrator.lowPowerMode=true

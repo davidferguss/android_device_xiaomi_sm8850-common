@@ -2,8 +2,6 @@
 # vibratorfeature-wrapper. Rules derived from the stock vendor policy of OS4.0.2.0.XPMMIXM and
 # from xiaomi17-pudding-dev/device_xiaomi_sm8850-common.
 
-type hal_vibrator_tuner_service, hal_service_type, protected_service, service_manager_type;
-
 # The stock HAL plays waveforms through PAL / the audio path
 hal_client_domain(hal_vibrator_default, hal_audio)
 

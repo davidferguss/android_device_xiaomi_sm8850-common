@@ -1,0 +1,2 @@
+# IVibratorTuner/default of vibratorfeature-wrapper, used by XiaomiParts (parts_app)
+type hal_vibrator_tuner_service, hal_service_type, protected_service, service_manager_type;

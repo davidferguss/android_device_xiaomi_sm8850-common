@@ -310,3 +310,6 @@ wifi.aware.interface=wifi-aware0
 persist.vendor.audio.debugLevel=1
 log.tag.AudioSystem-JNI=E
 log.tag.libbinder.BackendUnifiedServiceManager=E
+
+# Vibrator (stock vendor of OS4.0.6.0.XPMCNXM)
+ro.vendor.mm.vibrator.sys_path=/sys/class/qcom-haptics

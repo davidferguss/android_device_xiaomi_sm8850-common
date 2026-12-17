@@ -13,6 +13,10 @@ allow parts_app gpu_service:service_manager find;
 allow parts_app hal_touchfeature_xiaomi_service:service_manager find;
 binder_call(parts_app, hal_touchfeature_xiaomi_default)
 
+# Haptics tuning through IVibratorTuner/default of vibratorfeature-wrapper
+allow parts_app hal_vibrator_tuner_service:service_manager find;
+binder_call(parts_app, hal_vibrator_server)
+
 # Thermal profiles: mi_thermald reads the active profile from sconfig
 allow parts_app sysfs_thermal:file rw_file_perms;
 
