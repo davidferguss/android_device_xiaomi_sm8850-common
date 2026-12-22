@@ -161,4 +161,23 @@
     <string name="haptics_hardware_info_summary">Hardware LRA calibration: %1$.1f Hz resonant frequency (F0) · Q-factor %2$.1f</string>
     <string name="haptics_hardware_info_f0_only">Hardware LRA calibration: %1$.1f Hz resonant frequency (F0)</string>
     <string name="haptics_hardware_info_fallback">Hardware LRA calibration active via Xiaomi Vibrator HAL</string>
+
+    <!-- Charging thermal cutoff -->
+    <string name="charging_temp_cutoff_title">Charging cutoff temperature</string>
+    <string name="charging_temp_cutoff_summary">Target battery temperature during fast charging</string>
+    <string name="charging_temp_cutoff_default">Default (Stock ~38 °C)</string>
+    <string name="charging_temp_cutoff_38">38 °C</string>
+    <string name="charging_temp_cutoff_40">40 °C</string>
+    <string name="charging_temp_cutoff_42">42 °C</string>
+    <string name="charging_temp_cutoff_44">44 °C</string>
+    <string name="charging_temp_cutoff_45">45 °C</string>
+    <string name="charging_temp_cutoff_footer">Charges at full speed until the battery reaches the selected temperature, then smoothly regulates charging current to hold that temperature until charging finishes. Higher temperatures charge faster but generate more heat. Hardware JEITA protection (48 °C) always remains active.</string>
+
+    <!-- Bypass charging QS tile -->
+    <string name="bypass_charging_tile_label">Bypass charging</string>
+    <string name="bypass_charging_on">On</string>
+    <string name="bypass_charging_off">Off</string>
+    <string name="bypass_charging_plug_in">Plug in charger</string>
+    <string name="bypass_charging_low_battery">Battery too low</string>
+    <string name="bypass_charging_unavailable">Unavailable</string>
 </resources>

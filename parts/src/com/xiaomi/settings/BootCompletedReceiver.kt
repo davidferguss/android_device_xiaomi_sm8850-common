@@ -12,6 +12,7 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.UserHandle
 import android.util.Log
+import com.xiaomi.settings.battery.BypassChargingUtils
 import com.xiaomi.settings.haptics.HapticsService
 import com.xiaomi.settings.haptics.HapticsSettingsActivity
 import com.xiaomi.settings.haptics.VibratorTunerWrapper
@@ -49,6 +50,9 @@ class BootCompletedReceiver : BroadcastReceiver() {
 
         // Thermal profiles
         ThermalService.startService(context)
+
+        // Clear any stale bypass charging vote on boot
+        BypassChargingUtils.disableIfActive("boot")
     }
 
     companion object {

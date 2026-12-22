@@ -22,4 +22,12 @@
     <string name="thermal_profile_videochat">Videollamada</string>
     <string name="thermal_profile_navigation">Navegación</string>
     <string name="thermal_profile_phone">Teléfono</string>
+
+    <!-- Bypass charging QS tile -->
+    <string name="bypass_charging_tile_label">Carga en bypass</string>
+    <string name="bypass_charging_on">Activada</string>
+    <string name="bypass_charging_off">Desactivada</string>
+    <string name="bypass_charging_plug_in">Conecta el cargador</string>
+    <string name="bypass_charging_low_battery">Batería demasiado baja</string>
+    <string name="bypass_charging_unavailable">No disponible</string>
 </resources>
