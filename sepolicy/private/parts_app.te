@@ -1,7 +1,8 @@
-type parts_app, domain, coredomain;
 typeattribute parts_app mlstrustedsubject;
 
 app_domain(parts_app)
+
+allow parts_app sysfs:dir search;
 
 allow parts_app app_api_service:service_manager find;
 allow parts_app system_api_service:service_manager find;
