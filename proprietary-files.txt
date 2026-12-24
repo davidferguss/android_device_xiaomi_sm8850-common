@@ -1,5 +1,9 @@
-## Files are extracted from Redmi K90 Pro Max (OS4.0.8.0.XPMCNXM),
-## except entries pinned to other versions as noted below.
+## All unpinned blobs are extracted from POCO F8 Ultra global OS4.0.4.0.XPMMIXM
+## (myron_global-ota_full-OS4.0.4.0.XPMMIXM-user-17.0).
+## Pinned blobs come from other builds or have binary patches in
+## extract-files.py (|stock sha1|patched sha1): re-extracting keeps them
+## instead of taking them from another global or Chinese build. Their
+## source is noted next to them.
 
 # libmialgo.so and libcamxcommonutils are on device specific
 
@@ -743,7 +747,8 @@ vendor/lib64/vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk.so
 
 # Dolby
 vendor/bin/hw/vendor.dolby.dms.service
-vendor/bin/hw/vendor.hardware.media.c2.custom
+# Pinned - from global OS4.0.4.0.XPMMIXM (same in OS4.0.2.0), the tested copy
+vendor/bin/hw/vendor.hardware.media.c2.custom|ccdb37c4310316731c68d7154144e2e7506ffeb9|b92af488f710172aba3a563ef159a32f24b721fb
 vendor/etc/init/dms-service.rc
 vendor/etc/init/vendor.hardware.media.c2.custom.rc
 vendor/etc/media_codecs_mi_c2_audio.xml
@@ -755,10 +760,12 @@ vendor/lib64/libdapparamstorage.so
 vendor/lib64/libdeccfg.so
 vendor/lib64/libdlbdsservice.so
 vendor/lib64/libdmshal.so
-vendor/lib64/libdolbyclstc.so
-vendor/lib64/libdolbydecoderprocessor.so
+# Pinned - from global OS4.0.4.0.XPMMIXM, Dolby Vision config path patch
+vendor/lib64/libdolbyclstc.so|3e0e854688ef9d196b4795eb069b15edbe0db403|b6258dca7c4c82d59678b8fecac30cf67fbd1b7e
+vendor/lib64/libdolbydecoderprocessor.so|f26caae47705eced4ec295fcc2c7381ee9ca47cc|e797a66ef59ab5e8b68581ccde24898ba31bbe93
 vendor/lib64/libdolbyeglcore.so
-vendor/lib64/libdolbyottcameracontrol.so
+# Pinned - from global OS4.0.4.0.XPMMIXM, Dolby Vision config path patch
+vendor/lib64/libdolbyottcameracontrol.so|4f350ab5177fe3a77fd0ddcac938b1016b00f4bd|8bf2a92b778645856fee793f35412b395a7a60bf
 vendor/lib64/libdolbyproxyandroid.so
 vendor/lib64/libdolbyui.so
 vendor/lib64/libqcodec2_dolbydecoderfilter.so
@@ -1092,6 +1099,7 @@ odm/lib64/libteecli.so
 
 # Media
 system_ext/lib64/libmmosal.so
+# Pinned - from myron OS3.0.306.0.WPMCNXM (OS4.0 no longer ships it)
 system_ext/lib64/libmmparser_lite.so|6886957eda7038e235579f669694ba396898ed73
 vendor/bin/hw/qconfigservice
 vendor/bin/hw/vendor.qti.media.c2@1.0-service
@@ -1972,10 +1980,11 @@ system_ext/etc/seccomp_policy/imsvtdaemon.policy
 system_ext/lib64/vendor.qti.ImsVtService-ndk.so
 system_ext/framework/vendor.qti.ImsVtService-java.jar
 
-# Vibrator - from global OS4.0.2.0.XPMMIXM
+# Vibrator - stock HAL, the same in global OS4.0.2.0 and OS4.0.4.0
 # The stock HyperOS HAL registers as IVibrator/xiaomi (blob fixup); vibratorfeature-wrapper
 # serves IVibrator/default and IVibratorTuner/default on top of it
-odm/bin/hw/vendor.xiaomi.hardware.vibratorfeature.service;DISABLE_DEPS;REQUIRED=libtinyalsa,libpalclient,android.hardware.vibrator-V2-ndk
+# Pinned - from global OS4.0.4.0.XPMMIXM, instance name and amplitude threshold patches
+odm/bin/hw/vendor.xiaomi.hardware.vibratorfeature.service;DISABLE_DEPS;REQUIRED=libtinyalsa,libpalclient,android.hardware.vibrator-V2-ndk|c5fff11e8790e12e65c278383540afbf4bbd1762|6fb7a7ca002d6cbc05275ce9778caa5ea09abd1d
 odm/etc/init/vendor.xiaomi.hardware.vibratorfeature.service.rc
 odm/etc/permissions/vendor.hardware.vibratorfeature-permission.xml
 odm/etc/vintf/manifest/vendor.xiaomi.hardware.vibratorfeature.service.xml

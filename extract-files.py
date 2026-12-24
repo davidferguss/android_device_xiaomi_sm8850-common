@@ -77,7 +77,19 @@ lib_fixups: lib_fixups_user_type = {
     ): lib_fixup_remove,
 }
 
+# Binary patches. These blobs are pinned in proprietary-files.txt with the
+# stock and the patched SHA-1, so extracting from another global or Chinese
+# build keeps the tested binaries instead of replacing them:
+#   odm/bin/hw/vendor.xiaomi.hardware.vibratorfeature.service  global OS4.0.4.0.XPMMIXM
+#   vendor/lib64/libdolbyclstc.so                               global OS4.0.4.0.XPMMIXM
+#   vendor/lib64/libdolbydecoderprocessor.so                    global OS4.0.4.0.XPMMIXM
+#   vendor/lib64/libdolbyottcameracontrol.so                    global OS4.0.4.0.XPMMIXM
+#   vendor/bin/hw/vendor.hardware.media.c2.custom               global OS4.0.4.0.XPMMIXM
+#   system_ext/lib64/libwfdmmsrc_system.so                      CPH2745_11_C_OTA_1020
+#   system_ext/lib64/libwfdservice.so                           CPH2745_11_C_OTA_1020
+# When one of them changes, update both hashes in proprietary-files.txt.
 blob_fixups: blob_fixups_user_type = {
+    # Pinned: global OS4.0.4.0.XPMMIXM.
     # The stock vibrator HAL serves IVibrator/xiaomi instead of IVibrator/default (same-length
     # instance name); vibratorfeature-wrapper serves IVibrator/default on top of it
     'odm/bin/hw/vendor.xiaomi.hardware.vibratorfeature.service': blob_fixup()
@@ -97,6 +109,7 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace(
             r'(?ms)^# MIUI ADD: Telephony_CallEnhance\n.*?^# END Telephony_CallEnhance\n?',
             ''),
+    # Pinned: global OS4.0.4.0.XPMMIXM.
     (
         'vendor/lib64/libdolbyclstc.so',
         'vendor/lib64/libdolbyottcameracontrol.so',
@@ -166,6 +179,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/bin/hw/vendor.qti.media.c2audio@1.0-service',
     ): blob_fixup()
         .replace_needed('android.hardware.media.c2-V1-ndk.so', 'android.hardware.media.c2-V2-ndk.so'),
+    # Pinned: global OS4.0.4.0.XPMMIXM. The tested copy came from an earlier
+    # extraction: same NEEDED entries as this fixup, different ELF layout.
     'vendor/bin/hw/vendor.hardware.media.c2.custom': blob_fixup()
         .replace_needed('android.hardware.media.c2-V1-ndk.so', 'android.hardware.media.c2-V2-ndk.so')
         .replace_needed('libcodec2_aidl.so', 'libcodec2_aidl_noisurface.so'),
