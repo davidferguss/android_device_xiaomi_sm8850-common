@@ -196,7 +196,10 @@ DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix_aidl.xml
 DEVICE_MANIFEST_SKUS := canoe
 DEVICE_MANIFEST_CANOE_FILES := \
     $(COMMON_PATH)/configs/vintf/manifest_xiaomi.xml \
-    $(COMMON_PATH)/configs/vintf/manifest_canoe.xml \
+    $(COMMON_PATH)/configs/vintf/manifest_canoe.xml
+
+# Read after the vendor fragments, so it can override them
+ODM_MANIFEST_FILES := \
     $(COMMON_PATH)/configs/vintf/bluetooth_audio.xml
 
 # WiFi
