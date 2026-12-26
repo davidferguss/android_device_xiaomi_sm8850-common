@@ -1,32 +1,32 @@
 [
   {
-    "repository": "xt0032rus/android_hardware_xiaomi",
+    "repository": "davidferguss/android_hardware_xiaomi",
     "target_path": "hardware/xiaomi",
-    "branch": "inf"
+    "branch": "skylineui-A17"
   },
   {
-    "repository": "xt0032rus/proprietary_vendor_xiaomi_sm8850-common",
+    "repository": "davidferguss/proprietary_vendor_xiaomi_sm8850-common",
     "target_path": "vendor/xiaomi/sm8850-common",
-    "branch": "inf"
+    "branch": "skylineui-A17"
   },
   {
-    "repository": "xt0032rus/vendor_lunaris_dolby",
+    "repository": "davidferguss/vendor_lunaris_dolby",
     "target_path": "vendor/lunaris/dolby",
-    "branch": "lineage-24.0"
+    "branch": "skylineui-A17"
   },
   {
     "repository": "davidferguss/android_kernel_xiaomi_sm8850",
     "target_path": "kernel/platform/kernel-6.12/vendor/xiaomi/sm8850",
-    "branch": "pixel17"
+    "branch": "skylineui-A17"
   },
   {
     "repository": "davidferguss/android_kernel_xiaomi_sm8850-devicetrees",
     "target_path": "kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-devicetrees",
-    "branch": "pixel17"
+    "branch": "skylineui-A17"
   },
   {
     "repository": "davidferguss/android_kernel_xiaomi_sm8850-modules",
     "target_path": "kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-modules",
-    "branch": "pixel17"
+    "branch": "skylineui-A17"
   }
 ]
